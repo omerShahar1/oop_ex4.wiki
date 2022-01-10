@@ -1,23 +1,17 @@
 # Agent class
 Implements a single agent object in the game
 
-![Screenshot](images/ash.png)
-
-| *our agent* |
+![the agent](https://github.com/omerShahar1/oop_ex4/blob/master/images/ash.png)
 
 
 # Pokemon class
 Implements a single pokemon object in the game
 
-![Screenshot](images/pika.png)
-
-| *our pokemon in positive type* |
+![pokemon positive type](https://github.com/omerShahar1/oop_ex4/blob/master/images/pika.png)
 
 
 
-![Screenshot](images/balbazor.png)
-
-| *our pokemon in negative type* |
+![pokemon negative type](https://github.com/omerShahar1/oop_ex4/blob/master/images/balbazor.png)
 
 
 
