@@ -4,8 +4,7 @@ In this project we implement a Pokémon game, which run on a given server. our g
 
 
 ### screen shoot
-
-![Screenshot](![case 5](https://github.com/omerShahar1/oop_ex4/blob/master/images/case5.png)g)
+![case5](https://github.com/omerShahar1/oop_ex4/blob/master/images/case5.png)
 
 
 
