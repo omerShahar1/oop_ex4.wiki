@@ -6,11 +6,11 @@ Implements a single agent object in the game
 
 # Pokemon class
 Implements a single pokemon object in the game
-* positive type
+** positive type
 ![pokemon positive type](https://github.com/omerShahar1/oop_ex4/blob/master/images/pika.png)
 
 
-* negative type
+** negative type
 ![pokemon negative type](https://github.com/omerShahar1/oop_ex4/blob/master/images/balbazor.png)
 
 
