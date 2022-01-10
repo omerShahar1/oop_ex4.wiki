@@ -16,16 +16,15 @@ then we will delete the node from the hash map by using its id number.
 ## Location class
 * implementation for 3 dimension point in space
 * each object has 3 Doubles (the x value, y value and z value)
-* double distance function receive another point in space and return the distance.
 
 
 
 
 ## Node class
 * Implements node on a graph.
-* each object has Integer "id", Double "weight" and Location object "location" represent its location in our space.
+* each object has Integer "id" and Location object "location" represent its location in our space.
 
 
 ## Edge class
 * Implements the edge of the graph.
-* each object has two Integers "src" and "dest" representing the id's of the source node and destination node, Double "weight", String "info" and Integer "tag".
+* each object has two Integers "src" and "dest" representing the id's of the source node and destination node, Double "weight".
