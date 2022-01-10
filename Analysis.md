@@ -20,7 +20,4 @@
 | 15 | 180 |  593  |
 
 ##UML
-
-![Screenshot](images/UML.png)
-
-| *our UML.* |
+![UML](https://github.com/omerShahar1/oop_ex4/blob/master/images/UML.png)
